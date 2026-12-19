@@ -1,0 +1,17 @@
+HD2-EmoteSync  /  源码与许可
+
+本发行包中的 HD2-EmoteSync 框架代码采用 Mozilla Public License 2.0。
+包内 source/HD2-EmoteSync/ 目录提供本版本对应的可编辑框架源码及分发的修改。
+完整许可见包内 LICENSE 文件，或访问 https://www.mozilla.org/MPL/2.0/ 。
+
+独立曲目、动作、分镜、模型、游戏资源和第三方组件按各自的授权使用。
+
+HD2-EmoteSync  /  Source and license
+
+The HD2-EmoteSync framework code in this release is licensed under the
+Mozilla Public License 2.0. The matching editable source, including any
+distributed changes, is included in source/HD2-EmoteSync/ in this package.
+See LICENSE in this package or https://www.mozilla.org/MPL/2.0/ for the terms.
+
+Independent music, motion and camera data, models, game assets and
+third-party components are governed by their respective terms.

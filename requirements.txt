@@ -1,0 +1,2 @@
+# Python 3.10+; no Blender, game SDK, Lua VM or runtime connection.
+lz4>=4.3.3,<5
